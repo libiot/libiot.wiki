@@ -2,34 +2,34 @@ Welcome to the libiot wiki!
 
 ## Radio standards
 
-[Bluetooth]
+[Bluetooth](Bluetooth)
 
-[802.15.4]
+[802.15.4](802.15.4)
 
-[LoRa]
+[LoRa](LoRa)
 
-[NFC]
+[NFC](NFC)
 
-[OpenRF]
+[OpenRF](OpenRF)
 
 [OpenRF Code](http://openrf.codeplex.com/)
 
-[WiFi]
+[WiFi](WiFi)
 
-[ZigBee]
+[ZigBee](ZigBee)
 
 
 ## Wireless Protocols
 
-[6LoWPAN]
+[6LoWPAN](6LoWPAN)
 
-[LoRaWAN]
+[LoRaWAN](LoRaWAN)
 
-[Thread]
+[Thread](Thread)
 
 ## Application APIs
 
-[MQTT]
+[MQTT](MQTT)
 
-[CoAP]
+[CoAP](CoAP)
 
