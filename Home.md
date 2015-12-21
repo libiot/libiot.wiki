@@ -26,6 +26,8 @@ Welcome to the libiot wiki!
 
 [LoRaWAN](LoRaWAN)
 
+[OMA LWM2M](OMALWM2M)
+
 [OpenRF](OpenRF)
 
 [Open Interconnect] (OpenInterconnect)
