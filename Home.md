@@ -1,6 +1,10 @@
 Welcome to the libiot wiki!
 
-## Radio standards
+## Wireless standards
+
+[Sub 1 GHz](Sub1GHz)
+
+[2.4 GHz](24GHz)
 
 [Bluetooth](Bluetooth)
 
@@ -14,7 +18,7 @@ Welcome to the libiot wiki!
 
 [ZigBee](ZigBee)
 
-## Wireless Protocols
+## IoT Protocols
 
 [6LoWPAN](6LoWPAN)
 
@@ -23,6 +27,8 @@ Welcome to the libiot wiki!
 [LoRaWAN](LoRaWAN)
 
 [OpenRF](OpenRF)
+
+[Open Interconnect] (OpenInterconnect)
 
 [Thread](Thread)
 
