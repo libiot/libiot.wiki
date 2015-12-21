@@ -10,8 +10,6 @@ Welcome to the libiot wiki!
 
 [NFC](NFC)
 
-[OpenRF](OpenRF)
-
 [WiFi](WiFi)
 
 [ZigBee](ZigBee)
@@ -22,6 +20,8 @@ Welcome to the libiot wiki!
 [6LoWPAN](6LoWPAN)
 
 [LoRaWAN](LoRaWAN)
+
+[OpenRF](OpenRF)
 
 [Thread](Thread)
 
