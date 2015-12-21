@@ -34,6 +34,8 @@ Welcome to the libiot wiki!
 
 [Thread](Thread)
 
+[Very Simple Control Protocol](VSCP)
+
 ## Application APIs and Protocols
 
 [IPv6](IPv6)
