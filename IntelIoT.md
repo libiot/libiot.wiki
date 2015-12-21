@@ -8,7 +8,7 @@
 
 ## Quark SoC X1000
 
-[Quark SoC X1000](http://www.intel.com/content/www/us/en/embedded/products/quark/design-resources.html)
+[Quark SoC X1000](http://www.intel.com/content/www/us/en/embedded/products/quark/overview.html)
 
 [Intel Galileo Board](http://www.intel.com/content/www/us/en/embedded/products/galileo/galileo-overview.html)
 
