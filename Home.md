@@ -34,6 +34,8 @@ Welcome to the libiot wiki!
 
 ## OS support
 
+[Android](Android)
+
 [Linux](Linux)
 
 [mbed OS](mbedOS)
