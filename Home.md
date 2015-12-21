@@ -52,7 +52,7 @@ Welcome to the libiot wiki!
 
 [CoAP](CoAP)
 
-## SDR Tools
+## Tools
 
 [GNU Radio] (GNURadio)
 
