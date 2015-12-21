@@ -6,6 +6,8 @@ Welcome to the libiot wiki!
 
 ### 802.15.4
 
+802.15.4g
+
 ### LoRa
 
 ### NFC
@@ -31,6 +33,7 @@ Welcome to the libiot wiki!
 ## Application APIs
 
 ### MQTT
+[MQTT](MQTT)
 
 ### CoAP
 
