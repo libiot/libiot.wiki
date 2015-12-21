@@ -5,7 +5,7 @@
 
 ## IoT Distros
 
-[Ubuntu Core](http://www.ubuntu.com/internet-of-things)
+[Ubuntu Snappy](http://www.ubuntu.com/internet-of-things)
 
 [OpenWRT](https://openwrt.org/)
 
