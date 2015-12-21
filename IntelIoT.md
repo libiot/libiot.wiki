@@ -16,6 +16,9 @@
 
 [Intel Curie Module](http://www.intel.com/content/www/us/en/wearables/wearable-soc.html)
 
+[Arduino 101] (http://www.intel.com/content/www/us/en/do-it-yourself/arduino-101.html)
+
 ## Atom Dual Core
 
 [Intel Edison Module](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html)
+
