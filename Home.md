@@ -18,6 +18,8 @@ Welcome to the libiot wiki!
 
 [ZigBee](ZigBee)
 
+[Z-Wave](ZWave)
+
 ## IoT Protocols
 
 [6LoWPAN](6LoWPAN)
