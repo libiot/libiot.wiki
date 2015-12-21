@@ -4,4 +4,4 @@
 
 [OSS-7 - open source implementation of the DASH7 protocol](https://github.com/MOSAIC-LoPoW/dash7-ap-open-source-stack)
 
-[OpenTag is an open-source RTOS that implements the DASH7](https://github.com/jpnorair/OpenTag)
+[OpenTag is an open-source DASH7 Mode 2 protocol stack](https://github.com/jpnorair/OpenTag)
