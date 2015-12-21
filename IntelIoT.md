@@ -12,8 +12,10 @@
 
 [Intel Galileo Board](http://www.intel.com/content/www/us/en/embedded/products/galileo/galileo-overview.html)
 
+## Quark SE SoC
+
+[Intel Curie Module](http://www.intel.com/content/www/us/en/wearables/wearable-soc.html)
+
 ## Atom Dual Core
 
 [Intel Edison Module](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html)
-
-[Intel Curie Module](http://www.intel.com/content/www/us/en/wearables/wearable-soc.html)
