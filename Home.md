@@ -38,6 +38,8 @@ Welcome to the libiot wiki!
 
 [Thread](Thread)
 
+[Weave](Weave)
+
 [Very Simple Control Protocol](VSCP)
 
 ## Application APIs and Protocols
@@ -65,6 +67,8 @@ Welcome to the libiot wiki!
 ## Operating Systems
 
 [Android](Android)
+
+[Brillo](Brillo)
 
 [Contiki OS](ContikiOS)
 
