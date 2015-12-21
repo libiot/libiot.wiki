@@ -32,7 +32,7 @@ Welcome to the libiot wiki!
 
 [CoAP](CoAP)
 
-## OS support
+## Operating Systems
 
 [Android](Android)
 
