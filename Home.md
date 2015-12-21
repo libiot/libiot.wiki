@@ -12,8 +12,6 @@ Welcome to the libiot wiki!
 
 [OpenRF](OpenRF)
 
-[OpenRF Code](http://openrf.codeplex.com/)
-
 [WiFi](WiFi)
 
 [ZigBee](ZigBee)
