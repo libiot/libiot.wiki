@@ -24,6 +24,8 @@ Welcome to the libiot wiki!
 
 [6LoWPAN](6LoWPAN)
 
+[AllJoyn](AllJoyn)
+
 [DASH7](DASH7)
 
 [LoRaWAN](LoRaWAN)
