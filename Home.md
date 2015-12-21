@@ -77,3 +77,11 @@ Welcome to the libiot wiki!
 [Windows](Windows)
 
 [Xinu](Xinu)
+
+## Device Platforms
+
+[ARTIK](ARTIK)
+
+[mbed](mbed)
+
+[Intel IoT Platform](IntelIoT)
